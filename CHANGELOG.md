@@ -7,6 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.8.0] - 2026-12-11
+
+### Updated
+
+- timepicker-ui dependency from 4.7.0 to 4.8.0
+
+### Added
+
+- `--tp-color-scheme` CSS variable (from core). Set it to `only dark` in your own dark theme to get dark scrollbars and other browser-drawn parts
+
+### Fixed
+
+- Wheel columns no longer freeze or stop between two values on Android phones (from core)
+- Switching AM/PM on the clock skips disabled times and moves to the nearest time you can pick, except in range mode (from core)
+- An inline picker with `autoUpdate` no longer writes a disabled time to the input (from core)
+- Auto dark mode in Android browsers no longer recolors the picker, so each theme keeps its colors (from core)
+
+See the timepicker-ui 4.8.0 changelog for every core change.
+
+---
+
 ## [1.7.0] - 2026-11-11
 
 ### Updated
